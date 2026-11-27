@@ -1,0 +1,12 @@
+{
+  "test_flips": {
+    "prefix": "test_flips",
+    "body": "test_flips(${1:outcomes})",
+    "description": "Test Flips \u00b7 Count observed pass-to-fail or fail-to-pass transitions across reruns of one test. Reject nonbinary results."
+  },
+  "Import test_flips": {
+    "prefix": "use_test_flips",
+    "body": "use vendor::test_flips::test_flips;",
+    "description": "Import the installed Test Flips module"
+  }
+}
