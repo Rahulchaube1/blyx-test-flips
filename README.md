@@ -6,6 +6,9 @@ Count observed pass-to-fail or fail-to-pass transitions across reruns of one tes
 
 Testing, documents and accessible interfaces · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-test-flips](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-test-flips.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-test-flips)
+
 ## Function
 
 ```blyx
